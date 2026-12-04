@@ -1,1 +1,1 @@
-project for Sophia learning course
+project for Sophia learning course.
